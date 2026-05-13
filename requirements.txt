@@ -1,0 +1,8 @@
+streamlit
+psycopg2-binary
+requests
+pandas
+plotly
+python-dotenv
+folium
+streamlit-folium
